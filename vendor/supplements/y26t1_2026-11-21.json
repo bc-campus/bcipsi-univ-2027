@@ -1,0 +1,351 @@
+{
+ "version": "1.0",
+ "provenance": {
+  "source": "approved baseline DA.y26t1 (2026-11-21 마감, y26t1_deadline_2026-11-25.json)",
+  "note": "2026 마감 비교값. 원천 크롤러에 2026 자료가 없어 재생성 불가 → 고정 스냅샷"
+ },
+ "data": {
+  "__note": "",
+  "__basis": "2026-11-21",
+  "연성대학교": {
+   "y26": {
+    "in_quota": 587,
+    "in_appl": 9961,
+    "out_quota": 32,
+    "out_appl": 160,
+    "tot_quota": 619,
+    "tot_appl": 10121,
+    "in_rate": 16.9693,
+    "out_rate": 5,
+    "tot_rate": 16.3506,
+    "rk_tot_appl": 1,
+    "rk_tot_rate": 2
+   },
+   "diff": {
+    "in_quota": 62,
+    "in_rate": -0.5163000000000011,
+    "tot_appl": 732
+   }
+  },
+  "인하공업전문대학": {
+   "y26": {
+    "in_quota": 644,
+    "in_appl": 7879,
+    "out_quota": 83,
+    "out_appl": 610,
+    "tot_quota": 727,
+    "tot_appl": 8489,
+    "in_rate": 12.2345,
+    "out_rate": 7.3494,
+    "tot_rate": 11.6768,
+    "rk_tot_appl": 2,
+    "rk_tot_rate": 8
+   },
+   "diff": {
+    "in_quota": 4,
+    "in_rate": 1.4429999999999996,
+    "tot_appl": 1198
+   }
+  },
+  "부천대학교": {
+   "y26": {
+    "in_quota": 579,
+    "in_appl": 7969,
+    "out_quota": 88,
+    "out_appl": 473,
+    "tot_quota": 667,
+    "tot_appl": 8442,
+    "in_rate": 13.7634,
+    "out_rate": 5.375,
+    "tot_rate": 12.6567,
+    "rk_tot_appl": 3,
+    "rk_tot_rate": 5
+   },
+   "diff": {
+    "in_quota": -22,
+    "in_rate": 1.9009,
+    "tot_appl": 863
+   }
+  },
+  "신구대학교": {
+   "y26": {
+    "in_quota": 531,
+    "in_appl": 6312,
+    "out_quota": 0,
+    "out_appl": 0,
+    "tot_quota": 531,
+    "tot_appl": 6312,
+    "in_rate": 11.887,
+    "out_rate": null,
+    "tot_rate": 11.887,
+    "rk_tot_appl": 7,
+    "rk_tot_rate": 7
+   },
+   "diff": {
+    "in_quota": 20,
+    "in_rate": 3.4105999999999987,
+    "tot_appl": 2117
+   }
+  },
+  "한양여자대학교": {
+   "y26": {
+    "in_quota": 659,
+    "in_appl": 7361,
+    "out_quota": 60,
+    "out_appl": 60,
+    "tot_quota": 719,
+    "tot_appl": 7421,
+    "in_rate": 11.17,
+    "out_rate": 1,
+    "tot_rate": 10.3213,
+    "rk_tot_appl": 4,
+    "rk_tot_rate": 13
+   },
+   "diff": {
+    "in_quota": 19,
+    "in_rate": 0.6279000000000003,
+    "tot_appl": 634
+   }
+  },
+  "명지전문대학": {
+   "y26": {
+    "in_quota": 596,
+    "in_appl": 6417,
+    "out_quota": 198,
+    "out_appl": 366,
+    "tot_quota": 794,
+    "tot_appl": 6783,
+    "in_rate": 10.7668,
+    "out_rate": 1.8485,
+    "tot_rate": 8.5428,
+    "rk_tot_appl": 5,
+    "rk_tot_rate": 16
+   },
+   "diff": {
+    "in_quota": 0,
+    "in_rate": 0.9596999999999998,
+    "tot_appl": 615
+   }
+  },
+  "수원과학대학교": {
+   "y26": {
+    "in_quota": 410,
+    "in_appl": 4624,
+    "out_quota": 56,
+    "out_appl": 302,
+    "tot_quota": 466,
+    "tot_appl": 4926,
+    "in_rate": 11.278,
+    "out_rate": 5.3929,
+    "tot_rate": 10.5708,
+    "rk_tot_appl": 9,
+    "rk_tot_rate": 12
+   },
+   "diff": {
+    "in_quota": 173,
+    "in_rate": 0.3943999999999992,
+    "tot_appl": 2335
+   }
+  },
+  "대림대학교": {
+   "y26": {
+    "in_quota": 480,
+    "in_appl": 5343,
+    "out_quota": 37,
+    "out_appl": 187,
+    "tot_quota": 517,
+    "tot_appl": 5530,
+    "in_rate": 11.1313,
+    "out_rate": 5.0541,
+    "tot_rate": 10.6963,
+    "rk_tot_appl": 8,
+    "rk_tot_rate": 11
+   },
+   "diff": {
+    "in_quota": -14,
+    "in_rate": 2.755000000000001,
+    "tot_appl": 1214
+   }
+  },
+  "안산대학교": {
+   "y26": {
+    "in_quota": 284,
+    "in_appl": 5805,
+    "out_quota": 136,
+    "out_appl": 664,
+    "tot_quota": 420,
+    "tot_appl": 6469,
+    "in_rate": 20.4401,
+    "out_rate": 4.8824,
+    "tot_rate": 15.4024,
+    "rk_tot_appl": 6,
+    "rk_tot_rate": 3
+   },
+   "diff": {
+    "in_quota": 14,
+    "in_rate": -1.2018000000000022,
+    "tot_appl": 7
+   }
+  },
+  "동서울대학교": {
+   "y26": {
+    "in_quota": 376,
+    "in_appl": 4769,
+    "out_quota": 0,
+    "out_appl": 0,
+    "tot_quota": 376,
+    "tot_appl": 4769,
+    "in_rate": 12.6835,
+    "out_rate": null,
+    "tot_rate": 12.6835,
+    "rk_tot_appl": 10,
+    "rk_tot_rate": 4
+   },
+   "diff": {
+    "in_quota": 40,
+    "in_rate": 2.6602999999999994,
+    "tot_appl": 1614
+   }
+  },
+  "동양미래대학교": {
+   "y26": {
+    "in_quota": 620,
+    "in_appl": 4667,
+    "out_quota": 138,
+    "out_appl": 12,
+    "tot_quota": 758,
+    "tot_appl": 4679,
+    "in_rate": 7.5274,
+    "out_rate": 0.087,
+    "tot_rate": 6.1728,
+    "rk_tot_appl": 11,
+    "rk_tot_rate": 17
+   },
+   "diff": {
+    "in_quota": -1,
+    "in_rate": 2.471,
+    "tot_appl": 1537
+   }
+  },
+  "신안산대학교": {
+   "y26": {
+    "in_quota": 264,
+    "in_appl": 3168,
+    "out_quota": 41,
+    "out_appl": 311,
+    "tot_quota": 305,
+    "tot_appl": 3479,
+    "in_rate": 12,
+    "out_rate": 7.5854,
+    "tot_rate": 11.4066,
+    "rk_tot_appl": 14,
+    "rk_tot_rate": 9
+   },
+   "diff": {
+    "in_quota": -21,
+    "in_rate": 11.625499999999999,
+    "tot_appl": 2281
+   }
+  },
+  "유한대학교": {
+   "y26": {
+    "in_quota": 263,
+    "in_appl": 3995,
+    "out_quota": 155,
+    "out_appl": 235,
+    "tot_quota": 418,
+    "tot_appl": 4230,
+    "in_rate": 15.1901,
+    "out_rate": 1.5161,
+    "tot_rate": 10.1196,
+    "rk_tot_appl": 12,
+    "rk_tot_rate": 14
+   },
+   "diff": {
+    "in_quota": 8,
+    "in_rate": 3.511000000000001,
+    "tot_appl": 1251
+   }
+  },
+  "경복대학교": {
+   "y26": {
+    "in_quota": 299,
+    "in_appl": 3625,
+    "out_quota": 38,
+    "out_appl": 8,
+    "tot_quota": 337,
+    "tot_appl": 3633,
+    "in_rate": 12.1237,
+    "out_rate": 0.2105,
+    "tot_rate": 10.7804,
+    "rk_tot_appl": 13,
+    "rk_tot_rate": 10
+   },
+   "diff": {
+    "in_quota": 12,
+    "in_rate": 4.635100000000001,
+    "tot_appl": 1591
+   }
+  },
+  "경인여자대학교": {
+   "y26": {
+    "in_quota": 238,
+    "in_appl": 3128,
+    "out_quota": 47,
+    "out_appl": 290,
+    "tot_quota": 285,
+    "tot_appl": 3418,
+    "in_rate": 13.1429,
+    "out_rate": 6.1702,
+    "tot_rate": 11.993,
+    "rk_tot_appl": 15,
+    "rk_tot_rate": 6
+   },
+   "diff": {
+    "in_quota": 1,
+    "in_rate": 2.3299000000000003,
+    "tot_appl": 646
+   }
+  },
+  "재능대학교": {
+   "y26": {
+    "in_quota": 214,
+    "in_appl": 2964,
+    "out_quota": 93,
+    "out_appl": 8,
+    "tot_quota": 307,
+    "tot_appl": 2972,
+    "in_rate": 13.8505,
+    "out_rate": 0.086,
+    "tot_rate": 9.6808,
+    "rk_tot_appl": 16,
+    "rk_tot_rate": 15
+   },
+   "diff": {
+    "in_quota": 8,
+    "in_rate": 2.226099999999999,
+    "tot_appl": 665
+   }
+  },
+  "김포대학교": {
+   "y26": {
+    "in_quota": 71,
+    "in_appl": 1399,
+    "out_quota": 11,
+    "out_appl": 9,
+    "tot_quota": 82,
+    "tot_appl": 1408,
+    "in_rate": 19.7042,
+    "out_rate": 0.8182,
+    "tot_rate": 17.1707,
+    "rk_tot_appl": 17,
+    "rk_tot_rate": 1
+   },
+   "diff": {
+    "in_quota": 8,
+    "in_rate": 2.3717000000000006,
+    "tot_appl": 338
+   }
+  }
+ }
+}

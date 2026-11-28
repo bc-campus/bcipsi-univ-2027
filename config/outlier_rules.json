@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "source": "분석매니아 이상치 규칙표 v1 (2026-11-28, comet 12878879) — 게시 판정 전용, 값 수정 없음",
+  "scope": "2027학년도 수시2차 · 수집 2026-11-11~2026-11-25 · 17교 · 1,766행/일",
+  "run_contract": {
+    "order": ["S", "V", "R", "T", "D"],
+    "stop_behavior": "manifest 미기록 · 직전 화면 유지 · Actions 실패(종료코드 2)",
+    "warn_behavior": "게시 · 로그에 rule_id·키·수치·기준일 기록"
+  },
+  "collection_end": "2026-11-25",
+  "expected": {
+    "universities": 17,
+    "dates_from": "2026-11-11",
+    "dates_to": "2026-11-25",
+    "date_count": 15,
+    "rows_per_day": 1766,
+    "quota_blank_rows": 264,
+    "sum_appl": 112719,
+    "sum_quota": 8498
+  },
+  "rules": {
+    "S1": {"group": "구조", "severity": "stop", "desc": "시트 1개·헤더 8열 순서 일치"},
+    "S2": {"group": "구조", "severity": "stop", "desc": "대학 목록 = 승인 17교(누락·신규 0)"},
+    "S3": {"group": "구조", "severity": "stop", "desc": "수집일자 15일 연속(누락·중복·역전 0)"},
+    "S4": {"group": "구조", "severity": "stop", "desc": "복합키(대학·수집일자·전형·모집단위) 중복 0"},
+    "S5": {"group": "구조", "severity": "stop", "desc": "미등록 매핑 0(전형·대학×전형·모집단위)"},
+    "S6": {"group": "구조", "severity": "warn", "desc": "일자별 행수 1,766 ±0"},
+    "S7": {"group": "구조", "severity": "warn", "desc": "모집인원 공란 264행 유지"},
+    "S8": {"group": "구조", "severity": "stop", "desc": "모집·지원 결측·비숫자 0"},
+    "V1": {"group": "값", "severity": "stop", "desc": "음수·비정수 인원 0"},
+    "V2": {"group": "값", "severity": "stop", "desc": "집계 5종 합계 일치(지원·모집)"},
+    "V3": {"group": "값", "severity": "stop", "desc": "정원내+정원외 = 전체"},
+    "V4": {"group": "값", "severity": "stop", "desc": "모집 0·공란 경쟁률 산출 0"},
+    "V5": {"group": "값", "severity": "stop", "tolerance": 0.005, "desc": "경쟁률 = round(지원÷모집,2)"},
+    "V6": {"group": "값", "severity": "warn", "desc": "정원내/외 없는 행 null 유지"},
+    "T1": {"group": "시계열", "severity": "stop", "desc": "대학 누계 역행 0"},
+    "T2": {"group": "시계열", "severity": "stop", "warn_ratio": 0.0005, "desc": "모집단위 지원 감소 합 ≤0.05%는 경고, 초과 중단"},
+    "T3": {"group": "시계열", "severity": "warn", "stop_days": 2, "desc": "단독 대학 0증분 1일 경고 / 2일 연속 중단"},
+    "T4": {"group": "시계열", "severity": "stop", "concurrent_univs": 2, "desc": "동시 0증분 ≥2교 또는 총증분 0 → 중단"},
+    "T5": {"group": "시계열", "severity": "stop", "drop_ratio": -0.65, "median_days": 3, "desc": "총증분 ÷ 직전 3일 중앙값 ≤ −65% → 중단"},
+    "T6": {"group": "시계열", "severity": "stop", "warn_lag_days": 2, "stop_lag_days": 3, "desc": "기준일−실행일 −1 정상/−2 경고/≤−3 중단"},
+    "T7": {"group": "시계열", "severity": "pass", "desc": "수집 종료 후 갱신 없음 → 정상 통과(게시 스킵, 실패 아님)"},
+    "T8": {"group": "시계열", "severity": "warn", "desc": "마감 후 수집일자 ≥ 종료+1일 신규 행 → 경고+게시 보류"},
+    "D1": {"group": "분포", "severity": "warn", "max_share": 0.30, "desc": "단일 대학 증분 점유율 > 30% 경고"},
+    "D2": {"group": "분포", "severity": "warn", "max_growth": 2.00, "desc": "대학 증분 ÷ 전일 누계 > 200% 경고"},
+    "D3": {"group": "분포", "severity": "skip", "desc": "마감일 쏠림 — 화면 표시 정상 지표, 검사 제외"},
+    "D4": {"group": "분포", "severity": "skip", "desc": "모집단위·전형·계열 일별 변화율 — 미확정(1차 미적용)"},
+    "R1": {"group": "재현성", "severity": "stop", "desc": "승인 기준(3965a61d) 대비 수치·필드 차이 0"},
+    "R2": {"group": "재현성", "severity": "stop", "desc": "분할 재조립 = 승인 기준"},
+    "R3": {"group": "재현성", "severity": "warn", "desc": "비교군 구성원 탈락 0"}
+  }
+}

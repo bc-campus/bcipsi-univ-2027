@@ -1,0 +1,627 @@
+{
+ "version": "1.0",
+ "provenance": {
+  "source": "blocks/s2_block_2026-11-25/s2_block_detail_2026-11-25.json (확정 블록, 1,766행, 충돌 0)",
+  "note": "(대학, 원천 전형명) → 정원내/정원외. 근거 문자열 유지. 원천에 새 조합이 나오면 임의 배정 금지 → FAIL"
+ },
+ "pairs": [
+  {
+   "univ": "경복대학교",
+   "type": "고른기회1",
+   "class": "정원내",
+   "basis": "decision:#4"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "대학자체",
+   "class": "정원내",
+   "basis": "decision:#3"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "순수외국인",
+   "class": "정원외",
+   "basis": "decision:#23"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "decision:#1"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "전문대학이상졸업자",
+   "class": "정원외",
+   "basis": "decision:#14"
+  },
+  {
+   "univ": "경복대학교",
+   "type": "특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "기초생활수급자 및 차상위계층",
+   "class": "정원외",
+   "basis": "decision:#19"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "농어촌 출신자",
+   "class": "정원외",
+   "basis": "decision:#8"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "일반고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "decision:#1"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "전문대 이상 졸업자전형",
+   "class": "정원외",
+   "basis": "decision:#15"
+  },
+  {
+   "univ": "경인여자대학교",
+   "type": "특성화고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "김포대학교",
+   "type": "대학자체기준",
+   "class": "정원내",
+   "basis": "decision:#2"
+  },
+  {
+   "univ": "김포대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "decision:#1"
+  },
+  {
+   "univ": "김포대학교",
+   "type": "전문대졸이상학력자",
+   "class": "정원외",
+   "basis": "decision:#16"
+  },
+  {
+   "univ": "대림대학교",
+   "type": "기초생활수급자 및 차상위전형",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "대림대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "대림대학교",
+   "type": "특별전형(일반고전형)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "대림대학교",
+   "type": "특별전형(특성화고전형)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "대학자체전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "성인학습자전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "연계직업계고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "일반고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동서울대학교",
+   "type": "특성화고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동양미래대학교",
+   "type": "일반고 전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "동양미래대학교",
+   "type": "전문대학이상 졸업자 전형",
+   "class": "정원외",
+   "basis": "decision:#13"
+  },
+  {
+   "univ": "동양미래대학교",
+   "type": "특성화고 전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "일반전형(실기ㆍ면접위주)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(기회균형)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(농어촌학생)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(북한이탈주민)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(일반고)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(재외국민)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(전문대학이상졸업(예정)자)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "명지전문대학",
+   "type": "특별전형(특성화고)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "농어촌",
+   "class": "정원외",
+   "basis": "decision:#7"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "서해5도",
+   "class": "정원외",
+   "basis": "decision:#25"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "수급자 및 차상위",
+   "class": "정원외",
+   "basis": "decision:#18"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "전문대이상 졸업자",
+   "class": "정원외",
+   "basis": "decision:#10"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "특기자",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "부천대학교",
+   "type": "특성화고졸 재직자",
+   "class": "정원외",
+   "basis": "decision:#24"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "기초생활수급자 및 차상위계층",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "대학자체기준",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "일반고 출신자(일반과정)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "전문대학이상졸업자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "수원과학대학교",
+   "type": "특성화고 출신자(전문과정)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신구대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "decision:#1"
+  },
+  {
+   "univ": "신구대학교",
+   "type": "특별전형 성인학습자전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신구대학교",
+   "type": "특별전형 일반고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신구대학교",
+   "type": "특별전형 특성화고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "고른기회(만학도)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "농어촌",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "일반전형(실기)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "일반전형(학생부)",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "자기추천자",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "전문대학이상졸업자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "지역인재",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "특기자",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "신안산대학교",
+   "type": "특성화고졸재직자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 기초생활수급권자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 성인학습자",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 장애인",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 전문대학이상졸업자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "안산대학교",
+   "type": "특별전형 특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "기초수급 및 차상위",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "농어촌",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "대학자체",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "전문대이상졸업자",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "특별전형-일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "연성대학교",
+   "type": "특별전형-특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "기초생활수급자 및 차상위계층 전형",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "북한이탈주민 전형",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "일반고 전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "재직자 전형(특성화고 등을 졸업한 재직자)",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "전문대학 이상 졸업자 전형",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "유한대학교",
+   "type": "특성화고 전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "농어촌",
+   "class": "정원외",
+   "basis": "decision:#7"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "북한이탈주민",
+   "class": "정원외",
+   "basis": "decision:#21"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "수급자",
+   "class": "정원외",
+   "basis": "decision:#17"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "전문대졸",
+   "class": "정원외",
+   "basis": "decision:매니저 11972694 확정"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "특기자(어학)",
+   "class": "정원내",
+   "basis": "decision:#6"
+  },
+  {
+   "univ": "인하공업전문대학",
+   "type": "특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "기초생활수급자 및 차상위전형",
+   "class": "정원외",
+   "basis": "decision:#20"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "농어촌학생전형",
+   "class": "정원외",
+   "basis": "decision:#9"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "실기전형",
+   "class": "정원내",
+   "basis": "decision:#5"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "일반고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "전문대졸이상졸업자전형",
+   "class": "정원외",
+   "basis": "decision:#12"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "통일인재양성전형(북한이탈주민)",
+   "class": "정원외",
+   "basis": "decision:#22"
+  },
+  {
+   "univ": "재능대학교",
+   "type": "특성화고전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "한양여자대학교",
+   "type": "일반전형",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "한양여자대학교",
+   "type": "전문대이상",
+   "class": "정원외",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "한양여자대학교",
+   "type": "특별전형 대학자체기준",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "한양여자대학교",
+   "type": "특별전형 일반고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  },
+  {
+   "univ": "한양여자대학교",
+   "type": "특별전형 특성화고",
+   "class": "정원내",
+   "basis": "carry:직전 확정본"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "schema_version": "1.0",
+ "generation_id": "91d795fa40d0575d",
+ "generated_at_utc": "2026-11-28T05:58:03Z",
+ "source": {
+  "file": "구글드라이브/2027학년도 대학별 접수 자료.xlsx",
+  "sha256": "4cacb5bb8f9ced5222456316a006f27dc681436bed744bd10485ab09e6339e35",
+  "modified_kst": "2026-11-28 14:50"
+ },
+ "periods": {
+  "수시2차": {
+   "available": true,
+   "basis_date": "2026-11-25",
+   "collection_window": {
+    "from": "2026-11-11",
+    "to": "2026-11-25",
+    "days": 15
+   },
+   "files": {
+    "overview": {
+     "path": "2027/수시2차/overview.json",
+     "bytes": 5493,
+     "sha256": "db4b730ac035e4fba409440f6e71d55d96b6fbbfd5aa84b816396b88b3b59b64"
+    },
+    "daily": {
+     "path": "2027/수시2차/daily.json",
+     "bytes": 5051,
+     "sha256": "686786cbb3bf7f8db77bbcb94df6541a9b794d2de0e2767c1ad83f6b4fcd2561"
+    },
+    "compare": {
+     "path": "2027/수시2차/compare.json",
+     "bytes": 67501,
+     "sha256": "120acfef59e94b040eabfad920e3d27b96833aa979eda5e080a62075615512b0"
+    },
+    "fields": {
+     "path": "2027/수시2차/fields.json",
+     "bytes": 10104,
+     "sha256": "23a84895d6bd402ace2fd0635e65a2e2c4ec0413d56fdf4775e4caa072b4a22f"
+    },
+    "types": {
+     "path": "2027/수시2차/types.json",
+     "bytes": 7753,
+     "sha256": "32b47dc930f891218a9a3153ccf9f09685670c1f57adb05e2d72e4af39d206e2"
+    },
+    "detail": {
+     "path": "2027/수시2차/detail.json",
+     "bytes": 87047,
+     "sha256": "b344e679a15501dfd71b424a2026dcd1aa96686aa5e28abf17130310aebd1327"
+    }
+   }
+  },
+  "수시1차": {
+   "available": true,
+   "basis_date": "2026-09-30",
+   "source": "supplements/수시1차_snapshot.json (원천 크롤러에 09/30 자료 없음 — 고정)",
+   "files": {
+    "overview": {
+     "path": "2027/수시1차/overview.json",
+     "bytes": 5705,
+     "sha256": "442b084426b943db63c173f7ba6e9257a54d51092d70a978b3c48f9902d9bf7b"
+    },
+    "daily": {
+     "path": "2027/수시1차/daily.json",
+     "bytes": 7113,
+     "sha256": "53aeb2ad48339535785ce9c0afcac63d77e293405d1f66206e1f6ad831989b1e"
+    },
+    "compare": {
+     "path": "2027/수시1차/compare.json",
+     "bytes": 49628,
+     "sha256": "357597cfef10da239ff1768e3d8f1c4aedfe90533b558e42777f3ee04537f8bb"
+    },
+    "fields": {
+     "path": "2027/수시1차/fields.json",
+     "bytes": 10234,
+     "sha256": "34cf099ac5b8265dab030f4022d85fbf3c05b1b743e60fb29e8539b1734b0602"
+    },
+    "types": {
+     "path": "2027/수시1차/types.json",
+     "bytes": 7649,
+     "sha256": "3dfcf63207b10d12f69e8430accf8d1b215f1cdbc18663f747b24ba64b6d5633"
+    },
+    "detail": {
+     "path": "2027/수시1차/detail.json",
+     "bytes": 75088,
+     "sha256": "b4ed8a3d0370add93e8f59ac66d5b94e4c444e79bc372244c8d0cb7289dba382"
+    }
+   }
+  },
+  "정시": {
+   "available": false,
+   "reason": "2027-01-04 접수 시작 전"
+  }
+ },
+ "checks": {
+  "rows": 1766,
+  "dates": 15,
+  "universities": 17,
+  "dept_units": 516,
+  "quota_blank_rows": 264,
+  "appl_blank_rows": 0,
+  "unclassified_rows": 0,
+  "compare_univ_daily_17": true,
+  "sum_univs_appl": 112719,
+  "sum_allrank_appl": 112719,
+  "sum_fields_appl": 112719,
+  "sum_ttypes_appl": 112719,
+  "sum_daily_final": 112719,
+  "sum_univs_quota": 8498,
+  "sum_allrank_quota": 8498,
+  "sum_fields_quota": 8498,
+  "totals_agree": true,
+  "compare_members_dropped": 0,
+  "duplicate_rows_all_days": 0,
+  "duplicate_rows_basis_day": 0,
+  "compare_members_deduped": 0
+ },
+ "frozen_assets": {
+  "y26t1": {
+   "path": "2027/수시2차/y26t1.json",
+   "bytes": 4687,
+   "sha256": "c7cde4ab66c3271fe0262720f7151b3f91822f24b00c89b9133f07eb067c2633",
+   "provenance": {
+    "source": "approved baseline DA.y26t1 (2026-11-21 마감, y26t1_deadline_2026-11-25.json)",
+    "note": "2026 마감 비교값. 원천 크롤러에 2026 자료가 없어 재생성 불가 → 고정 스냅샷"
+   }
+  },
+  "page_constants": {
+   "path": "page_constants.json",
+   "bytes": 2463,
+   "sha256": "83d431293d30a804b3ab78e0d226a4ebbbd7f545f67086df4bee846491d70b70",
+   "provenance": {
+    "source": "approved baseline index.html sha256=3965a61d",
+    "note": "화면 전용 상수. ALT 는 비교 평균에 영향(수치 관련) — 변경은 승인 필요"
+   }
+  },
+  "compare_membership": {
+   "path": "supplements/compare_membership.json",
+   "sha256": "65813bda257a4539a11c49df565076f10c152a53941a1e7d85c0e15687613606",
+   "provenance": {
+    "source": "데이터맨 비교매핑 중복수정 v1.1 (2026-11-28, comet 12890247)",
+    "note": "같은 본교학과 안 같은 대학·학과 1행(same>near). 총괄 승인 의도 변경"
+   }
+  }
+ }
+}
